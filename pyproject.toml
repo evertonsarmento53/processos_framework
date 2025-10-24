@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "processos_framework"
+version = "0.1.0"
+description = "A framework for managing processes with CRUD operations, data treatment, testing, methodologies, and reporting."
+authors = ["Seu Nome <seu.email@example.com>"]
+license = "MIT"
+
+[tool.poetry.dependencies]
+python = "^3.8"
+
+[tool.poetry.dev-dependencies]
+pytest = "^6.0"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"

@@ -1,0 +1,7 @@
+# requirements.txt
+
+pandas
+numpy
+sqlite3
+matplotlib
+pytest

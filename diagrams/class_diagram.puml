@@ -1,0 +1,54 @@
+@startuml
+package "processos" {
+    class Processos {
+        +id_processo: int
+        +cron_processo: str
+        +status_processo: str
+        +codigo_status_processo: str
+        +buscar_dados()
+        +tratar_dados()
+        +testar_entrada()
+        +aplicar_metodologia()
+        +testar_saida()
+        +enviar_relatorio()
+        +salvar_dados()
+    }
+
+    class CRUD {
+        +create()
+        +read()
+        +update()
+        +delete()
+    }
+
+    class Tratamento {
+        +limpar_dados()
+        +normalizar_dados()
+    }
+
+    class Testes {
+        +testar_entrada()
+        +testar_saida()
+    }
+
+    class Metodologia {
+        +aplicar_metodo()
+    }
+
+    class Relatorio {
+        +gerar_relatorio()
+    }
+
+    class Modelos {
+        +criar_modelo()
+    }
+
+    Processos <|-- CRUD
+    Processos <|-- Tratamento
+    Processos <|-- Testes
+    Processos <|-- Metodologia
+    Processos <|-- Relatorio
+    Processos <|-- Modelos
+}
+
+@enduml
